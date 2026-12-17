@@ -1,7 +1,7 @@
 {
   "name": "LibreTV 源清单（自建自动更新）",
-  "version": "2026.12.16",
-  "exportedAt": "2026-12-16",
+  "version": "2026.12.17",
+  "exportedAt": "2026-12-17",
   "sources": [
     {
       "name": "量子资源",
@@ -14,10 +14,6 @@
     {
       "name": "最大资源",
       "url": "https://api.zuidapi.com/api.php/provide/vod"
-    },
-    {
-      "name": "无尽资源",
-      "url": "https://api.wujinapi.net/api.php/provide/vod"
     },
     {
       "name": "辣椒资源",
@@ -140,10 +136,6 @@
       "url": "https://lzizy8.com/api.php/provide/vod"
     },
     {
-      "name": "csp_xml_无尽",
-      "url": "https://api.wujinapi.me/api.php/provide/vod/?ac=list"
-    },
-    {
       "name": "csp_xml_优质",
       "url": "https://api.1080zyku.com/inc/api_mac10.php?ac=list"
     },
@@ -154,10 +146,6 @@
     {
       "name": "baofeng2",
       "url": "https://app.bfzyapi.com/api.php/provide/vod"
-    },
-    {
-      "name": "wujincc",
-      "url": "https://api.wujinapi.cc/api.php/provide/vod"
     },
     {
       "name": "zuidame",
